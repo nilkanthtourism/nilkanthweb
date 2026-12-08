@@ -1,1 +1,217 @@
-Jay SSwaminarayan
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Nilkanth Tourism offers domestic and international tours, customized holidays, hotel and flight booking, and visa guidance.">
+  <title>Home | Nilkanth Tourism</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+
+<div class="topbar py-2">
+  <div class="container d-flex justify-content-between align-items-center gap-3">
+    <div class="d-flex gap-3 align-items-center">
+      <span><i class="bi bi-geo-alt me-1"></i> Rajkot, Gujarat</span>
+      <a class="hide-mobile" href="mailto:nilkanthtourism@gmail.com"><i class="bi bi-envelope me-1"></i> nilkanthtourism@gmail.com</a>
+    </div>
+    <div class="d-flex gap-3">
+      <a href="https://facebook.com/" target="_blank" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+      <a href="https://instagram.com/" target="_blank" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+      <a href="https://wa.me/919033221100" target="_blank" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+    </div>
+  </div>
+</div>
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top py-1">
+  <div class="container">
+    <a class="navbar-brand py-0" href="index.html"><img src="assets/images/logo.png" alt="Nilkanth Tourism Logo"></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="mainNavbar">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Packages</a>
+          <ul class="dropdown-menu dropdown-menu-dark">
+            <li><a class="dropdown-item" href="domestic-packages.html">Domestic Packages</a></li>
+            <li><a class="dropdown-item" href="international-packages.html">International Packages</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="testimonials.html">Testimonials</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item ms-lg-2"><button class="btn btn-brand btn-sm" data-bs-toggle="modal" data-bs-target="#quickInquiryModal">Quick Inquiry</button></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-7">
+        <div class="hero-badge mb-3"><i class="bi bi-patch-check-fill text-warning"></i> Your Trusted Travel Partner Since 2006</div>
+        <h1>Explore The World With <span>Confidence</span></h1>
+        <p class="my-4">From family holidays and honeymoons to international adventures and corporate travel, we make every journey comfortable, memorable and completely hassle-free.</p>
+        <div class="d-flex flex-wrap gap-3">
+          <a class="btn btn-brand" href="domestic-packages.html">Explore Packages <i class="bi bi-arrow-right ms-1"></i></a>
+          <a class="btn btn-outline-light rounded-pill px-4 py-3" href="about.html">Know More About Us</a>
+        </div>
+      </div>
+      <div class="col-lg-5">
+        <div class="inquiry-card">
+          <h4 class="fw-bold text-dark">Quick Tour Inquiry</h4>
+          <p class="text-muted small">Tell us where you want to go.</p>
+          <form id="heroInquiryForm" class="needs-validation" novalidate>
+            <div class="row g-3">
+              <div class="col-12"><input type="text" name="name" class="form-control" placeholder="Full Name" required></div>
+              <div class="col-12"><input type="tel" name="phone" class="form-control" placeholder="Phone Number" required></div>
+              <div class="col-12"><input type="text" name="destination" class="form-control" placeholder="Preferred Destination"></div>
+              <div class="col-6"><input type="date" name="travelDate" class="form-control"></div>
+              <div class="col-6"><input type="number" name="travellers" min="1" value="2" class="form-control" placeholder="Travellers"></div>
+              <input type="hidden" name="travelType" value="General Inquiry"><input type="hidden" name="email" value=""><input type="hidden" name="message" value="">
+              <div class="col-12"><button class="btn btn-brand w-100" type="submit">Get Free Assistance</button></div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-title text-center mb-5"><div class="eyebrow">Complete Travel Solutions</div><h2>Everything You Need For A Perfect Journey</h2><p class="mx-auto">Professional planning, transparent guidance and end-to-end support under one roof.</p></div>
+    <div class="row g-4"><div class="col-md-6 col-lg-4"><div class="service-card"><div class="service-icon mb-3"><i class="bi bi-globe-americas"></i></div><h5>International Tours</h5><p>Carefully planned global holidays with sightseeing, stays, transport and guided experiences.</p></div></div><div class="col-md-6 col-lg-4"><div class="service-card"><div class="service-icon mb-3"><i class="bi bi-map"></i></div><h5>Domestic Tours</h5><p>Explore India through memorable packages for families, couples, groups and senior citizens.</p></div></div><div class="col-md-6 col-lg-4"><div class="service-card"><div class="service-icon mb-3"><i class="bi bi-sliders"></i></div><h5>Tailor-Made Packages</h5><p>Customized travel plans based on destination, dates, budget, interests and requirements.</p></div></div><div class="col-md-6 col-lg-4"><div class="service-card"><div class="service-icon mb-3"><i class="bi bi-building"></i></div><h5>Hotel Booking</h5><p>Reliable hotel, resort and luxury stay bookings at competitive prices.</p></div></div><div class="col-md-6 col-lg-4"><div class="service-card"><div class="service-icon mb-3"><i class="bi bi-airplane"></i></div><h5>Air Ticket Booking</h5><p>Domestic and international flight reservations with convenient travel options.</p></div></div><div class="col-md-6 col-lg-4"><div class="service-card"><div class="service-icon mb-3"><i class="bi bi-passport"></i></div><h5>Passport & Visa Guidance</h5><p>Professional support for passport, visa and travel-document requirements.</p></div></div></div>
+    <div class="text-center mt-4"><a href="services.html" class="btn btn-outline-brand">View All Services</a></div>
+  </div>
+</section>
+
+<section class="section section-light">
+  <div class="container">
+    <div class="d-flex flex-column flex-lg-row justify-content-between align-items-lg-end gap-3 mb-5"><div class="section-title"><div class="eyebrow">Featured Tours</div><h2>Popular Holiday Packages</h2><p>Sample package cards ready to be replaced with your actual upcoming tours.</p></div><div><a href="domestic-packages.html" class="btn btn-outline-brand">View All Packages</a></div></div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4"><div class="package-card"><div class="package-image"><img src="https://images.unsplash.com/photo-1598091383021-15ddea10925d?auto=format&fit=crop&w=900&q=85" alt="Kashmir"><span class="package-badge">Domestic</span></div><div class="content"><div class="package-meta mb-2"><i class="bi bi-clock me-1"></i> 6 Days / 5 Nights</div><h5>Magical Kashmir</h5><p class="text-muted">Srinagar, Gulmarg, Pahalgam and unforgettable Himalayan views.</p><a href="domestic-packages.html" class="fw-semibold">View Details <i class="bi bi-arrow-right"></i></a></div></div></div>
+      <div class="col-md-6 col-lg-4"><div class="package-card"><div class="package-image"><img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=900&q=85" alt="Dubai"><span class="package-badge">International</span></div><div class="content"><div class="package-meta mb-2"><i class="bi bi-clock me-1"></i> 5 Days / 4 Nights</div><h5>Dazzling Dubai</h5><p class="text-muted">City tours, desert safari, iconic attractions and luxury experiences.</p><a href="international-packages.html" class="fw-semibold">View Details <i class="bi bi-arrow-right"></i></a></div></div></div>
+      <div class="col-md-6 col-lg-4"><div class="package-card"><div class="package-image"><img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=900&q=85" alt="Bali"><span class="package-badge">Honeymoon</span></div><div class="content"><div class="package-meta mb-2"><i class="bi bi-clock me-1"></i> 6 Days / 5 Nights</div><h5>Romantic Bali</h5><p class="text-muted">Private romantic experiences, beaches, temples and scenic stays.</p><a href="international-packages.html" class="fw-semibold">View Details <i class="bi bi-arrow-right"></i></a></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6"><div class="why-image"><div class="experience-box"><div class="fs-2 fw-bold">20+</div><div>Years of Experience</div></div></div></div>
+      <div class="col-lg-6"><div class="section-title mb-4"><div class="eyebrow">Why Choose Us</div><h2>Travel Planning Built On Trust And Genuine Care</h2><p>We do not just book travel. We carefully manage every detail from the first discussion to your safe return home.</p></div>
+        <ul class="check-list">
+          <li><i class="bi bi-check-circle-fill"></i><div><strong>Transparent Pricing</strong><br><span class="text-muted">Clear guidance with a strict no hidden charges approach.</span></div></li>
+          <li><i class="bi bi-check-circle-fill"></i><div><strong>Personalized Planning</strong><br><span class="text-muted">Every itinerary is designed around your comfort, budget and interests.</span></div></li>
+          <li><i class="bi bi-check-circle-fill"></i><div><strong>End-to-End Support</strong><br><span class="text-muted">Support before, during and after your journey.</span></div></li>
+          <li><i class="bi bi-check-circle-fill"></i><div><strong>Trusted Experience Since 2006</strong><br><span class="text-muted">Thousands of domestic and international travel experiences.</span></div></li>
+        </ul>
+        <a href="about.html" class="btn btn-brand mt-4">Our Story</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-sm"><div class="container"><div class="stats-strip"><div class="row text-center g-4"><div class="col-6 col-lg-3"><div class="stat-number">20+</div><div class="stat-label">Years Experience</div></div><div class="col-6 col-lg-3"><div class="stat-number">1000s</div><div class="stat-label">Happy Travellers</div></div><div class="col-6 col-lg-3"><div class="stat-number">100%</div><div class="stat-label">Personalized Support</div></div><div class="col-6 col-lg-3"><div class="stat-number">24×7</div><div class="stat-label">Tour Assistance</div></div></div></div></div></section>
+
+<section class="section section-light">
+  <div class="container">
+    <div class="section-title text-center mb-5"><div class="eyebrow">Traveller Stories</div><h2>What Our Customers Say</h2><p class="mx-auto">Replace these sample testimonials with real customer reviews.</p></div>
+    <div class="row g-4">
+      <div class="col-md-4"><div class="testimonial-card"><div class="quote"><i class="bi bi-quote"></i></div><p>Everything was perfectly organized, from hotel bookings to sightseeing. Our family enjoyed a completely stress-free vacation.</p><div class="d-flex align-items-center gap-3"><img class="avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80" alt="Customer"><div><strong class="text-dark">Neha Patel</strong><div class="small text-muted">Family Traveller</div></div></div></div></div>
+      <div class="col-md-4"><div class="testimonial-card"><div class="quote"><i class="bi bi-quote"></i></div><p>Transparent pricing and excellent support. The Nilkanth Tourism team was available whenever we needed guidance.</p><div class="d-flex align-items-center gap-3"><img class="avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80" alt="Customer"><div><strong class="text-dark">Rakesh Mehta</strong><div class="small text-muted">International Traveller</div></div></div></div></div>
+      <div class="col-md-4"><div class="testimonial-card"><div class="quote"><i class="bi bi-quote"></i></div><p>Our group tour was comfortable, safe and full of memorable experiences. We would happily travel with them again.</p><div class="d-flex align-items-center gap-3"><img class="avatar" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=80" alt="Customer"><div><strong class="text-dark">Bhavna Shah</strong><div class="small text-muted">Group Traveller</div></div></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section"><div class="container"><div class="cta-section d-flex flex-column flex-lg-row align-items-lg-center justify-content-between gap-4"><div><h2 class="fw-bold">Your Dream Destination Starts Here.</h2><p class="mb-0 text-white-50">Let our experienced team create a travel experience tailored just for you.</p></div><button class="btn btn-brand flex-shrink-0" data-bs-toggle="modal" data-bs-target="#quickInquiryModal">Plan My Trip</button></div></div></section>
+
+<footer class="pt-5">
+  <div class="container">
+    <div class="row g-4 pb-4">
+      <div class="col-lg-4">
+        <img src="assets/images/logo.png" alt="Nilkanth Tourism" class="footer-logo mb-3">
+        <p>Complete travel solutions designed to make every journey smooth, enjoyable and memorable.</p>
+        <div class="mt-3">
+          <a class="social-link" href="https://facebook.com/" target="_blank" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a class="social-link" href="https://instagram.com/" target="_blank" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a class="social-link" href="https://wa.me/919033221100" target="_blank" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h5>Quick Links</h5>
+        <ul class="list-unstyled lh-lg">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="gallery.html">Tour Gallery</a></li>
+          <li><a href="testimonials.html">Testimonials</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-3">
+        <h5>Tour Packages</h5>
+        <ul class="list-unstyled lh-lg">
+          <li><a href="domestic-packages.html">Domestic Packages</a></li>
+          <li><a href="international-packages.html">International Packages</a></li>
+          <li><a href="services.html">Family Tours</a></li>
+          <li><a href="services.html">Honeymoon Packages</a></li>
+          <li><a href="services.html">Corporate / MICE Tours</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3">
+        <h5>Contact Us</h5>
+        <p><i class="bi bi-envelope me-2 text-warning"></i><a href="mailto:nilkanthtourism@gmail.com">nilkanthtourism@gmail.com</a></p>
+        <p><i class="bi bi-telephone me-2 text-warning"></i><a href="tel:+919033221100">+91 90332 21100</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom py-3 d-flex flex-column flex-md-row justify-content-between gap-2">
+      <span>© <span id="currentYear"></span> Nilkanth Tourism. All Rights Reserved.</span>
+      <span>A Division of Nilkanth Enterprise</span>
+    </div>
+  </div>
+</footer>
+
+<div class="floating-actions">
+  <a class="floating-btn whatsapp" href="#" data-whatsapp-message="Hello Nilkanth Tourism, I would like to know more about your tour packages." aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+</div>
+
+<div class="modal fade" id="quickInquiryModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg">
+    <div class="modal-content">
+      <div class="modal-header p-4">
+        <div><h4 class="modal-title fw-bold mb-1">Plan Your Dream Holiday</h4><p class="mb-0 text-white-50">Share your requirements and our travel expert will assist you.</p></div>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body p-4">
+        <form id="quickInquiryForm" class="needs-validation" novalidate>
+          <div class="row g-3">
+            <div class="col-md-6"><label class="form-label">Full Name *</label><input type="text" name="name" class="form-control" required></div>
+            <div class="col-md-6"><label class="form-label">Phone Number *</label><input type="tel" name="phone" class="form-control" required></div>
+            <div class="col-md-6"><label class="form-label">Email</label><input type="email" name="email" class="form-control"></div>
+            <div class="col-md-6"><label class="form-label">Destination</label><input type="text" name="destination" class="form-control" placeholder="e.g. Dubai, Kashmir"></div>
+            <div class="col-md-4"><label class="form-label">Travel Type</label><select name="travelType" class="form-select"><option>Family Tour</option><option>Honeymoon</option><option>Group Tour</option><option>Corporate / MICE</option><option>Customized Tour</option></select></div>
+            <div class="col-md-4"><label class="form-label">Travel Date</label><input type="date" name="travelDate" class="form-control"></div>
+            <div class="col-md-4"><label class="form-label">Travellers</label><input type="number" name="travellers" min="1" class="form-control" value="2"></div>
+            <div class="col-12"><label class="form-label">Message</label><textarea name="message" class="form-control" rows="3"></textarea></div>
+            <div class="col-12"><button class="btn btn-brand w-100" type="submit"><i class="bi bi-whatsapp me-2"></i>Send Inquiry on WhatsApp</button></div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
