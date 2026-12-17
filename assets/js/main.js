@@ -1,6 +1,8 @@
-// Replace this number with the official WhatsApp number, including country code.
-// Example for India: 919328054277 (without +, spaces or dashes)
-const WHATSAPP_NUMBER = "919033221100";
+// ===== SOCIAL LINKS: sirf yahan badlo =====
+const FACEBOOK_LINK = "https://www.facebook.com/1amittank";
+const INSTAGRAM_LINK = "https://www.instagram.com/amittanknilkanthenterprise/";
+const WHATSAPP_NUMBER = "919033221100"; // 91 ke saath, bina + ya space
+// ==========================================
 
 function openWhatsApp(message) {
   const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
@@ -41,6 +43,17 @@ function submitInquiry(formId, sourceLabel) {
 }
 
 document.addEventListener("DOMContentLoaded", function () {
+  // Upar wale links poori site par lagana
+  const socialLinks = {
+    Facebook: FACEBOOK_LINK,
+    Instagram: INSTAGRAM_LINK,
+    WhatsApp: `https://wa.me/${WHATSAPP_NUMBER}`
+  };
+  Object.entries(socialLinks).forEach(([label, url]) => {
+    document.querySelectorAll(`a[aria-label="${label}"]:not([data-whatsapp-message])`)
+      .forEach((link) => { link.href = url; });
+  });
+
   submitInquiry("heroInquiryForm", "Website Home Inquiry");
   submitInquiry("quickInquiryForm", "Quick Inquiry Popup");
   submitInquiry("contactForm", "Contact Page");
